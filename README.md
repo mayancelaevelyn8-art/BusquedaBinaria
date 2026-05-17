@@ -1,19 +1,14 @@
-## Getting Started
+# Búsqueda Binaria - Estructura de Datos
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+**Universidad Politécnica Salesiana**
 
-## Folder Structure
+Asignatura: Estructura de Datos
+Estudiante: Evelyn Mayancela 
+Deber: Búsqueda Binaria 
+Fecha: 13/05/2026 
 
-The workspace contains two folders by default, where:
+## Descripción
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+Implementación de búsqueda binaria sobre un arreglo de objetos `Persona` en Java. Se busca una persona por su edad utilizando el algoritmo de búsqueda binaria, previo ordenamiento del arreglo con bubble sort.
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
-"# BusquedaBinaria" 
+## Estructura del proyecto
